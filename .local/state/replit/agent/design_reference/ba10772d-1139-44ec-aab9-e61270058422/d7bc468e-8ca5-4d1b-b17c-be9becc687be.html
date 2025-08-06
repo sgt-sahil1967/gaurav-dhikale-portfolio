@@ -1,0 +1,783 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gaurav Dhikale - Digital Marketing Specialist</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'inter': ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: '#6B46C1',
+                        secondary: '#14B8A6',
+                        accent: '#A78BFA',
+                        dark: '#1F2937',
+                        light: '#F9FAFB'
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 0.6s ease-in-out',
+                        'slide-up': 'slideUp 0.8s ease-out',
+                        'bounce-slow': 'bounce 2s infinite'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes slideUp {
+            from { opacity: 0; transform: translateY(50px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #6B46C1 0%, #14B8A6 100%);
+        }
+        .skill-bar {
+            transition: width 2s ease-in-out;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="font-inter bg-white text-dark">
+    <!-- Navigation -->
+    <!-- @COMPONENT: Navigation [Fixed header with smooth scroll links] -->
+    <nav class="fixed top-0 w-full bg-white/90 backdrop-blur-md z-50 shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <div class="text-2xl font-bold text-primary">
+                    Gaurav.
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="text-dark hover:text-primary transition-colors duration-300">Home</a>
+                    <a href="#about" class="text-dark hover:text-primary transition-colors duration-300">About</a>
+                    <a href="#experience" class="text-dark hover:text-primary transition-colors duration-300">Experience</a>
+                    <a href="#projects" class="text-dark hover:text-primary transition-colors duration-300">Projects</a>
+                    <a href="#contact" class="text-dark hover:text-primary transition-colors duration-300">Contact</a>
+                </div>
+                <div class="md:hidden">
+                    <button class="text-dark hover:text-primary">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!-- @END_COMPONENT: Navigation -->
+
+    <!-- Hero Section -->
+    <!-- @COMPONENT: HeroSection [Full-width gradient background with introduction] -->
+    <section id="home" class="gradient-bg min-h-screen flex items-center relative overflow-hidden">
+        <div class="absolute inset-0 bg-black/10"></div>
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="text-white animate-fade-in">
+                    <p class="text-lg mb-4 text-white/90">Hello, I'm</p>
+                    <h1 class="text-5xl lg:text-7xl font-bold mb-6 leading-tight">
+                        Gaurav<br>
+                        <span class="text-secondary">Dhikale</span>
+                    </h1>
+                    <h2 class="text-2xl lg:text-3xl mb-6 text-white/90 font-light">
+                        Digital Marketing Specialist
+                    </h2>
+                    <p class="text-lg mb-8 text-white/80 max-w-lg leading-relaxed">
+                        Transforming brands through strategic digital marketing, compelling content creation, and data-driven campaigns that drive engagement and growth.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="#contact" class="bg-white text-primary px-8 py-3 rounded-full font-semibold hover:bg-white/90 transition-all duration-300 text-center">
+                            Get In Touch
+                        </a>
+                        <a href="#projects" class="border-2 border-white text-white px-8 py-3 rounded-full font-semibold hover:bg-white hover:text-primary transition-all duration-300 text-center">
+                            View My Work
+                        </a>
+                    </div>
+                </div>
+                <div class="flex justify-center lg:justify-end animate-slide-up">
+                    <!-- Professional headshot placeholder for marketing professional in modern office setting -->
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&h=600" 
+                             alt="Professional headshot of Gaurav Dhikale" 
+                             class="rounded-2xl shadow-2xl w-80 h-96 object-cover border-4 border-white/20">
+                        <div class="absolute -bottom-4 -right-4 bg-secondary text-white p-4 rounded-xl shadow-lg">
+                            <i class="fas fa-chart-line text-2xl"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 text-white animate-bounce-slow">
+            <i class="fas fa-chevron-down text-xl"></i>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: HeroSection -->
+
+    <!-- About Section -->
+    <!-- @COMPONENT: AboutSection [Professional summary with code block style] -->
+    <section id="about" class="py-20 bg-light">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl lg:text-5xl font-bold text-dark mb-6">About Me</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Passionate about creating dynamic marketing strategies and data-driven campaigns
+                </p>
+            </div>
+            
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h3 class="text-2xl font-bold text-dark mb-6">Professional Summary</h3>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        An accomplished and astute marketing professional with hands-on experience in digital marketing, content creation, and strategic campaign development. Expert in leveraging HubSpot, Canva, Mailchimp, and Google Analytics for high-impact marketing initiatives.
+                    </p>
+                    <p class="text-gray-600 mb-8 leading-relaxed">
+                        Currently pursuing B.Tech in Computer Science & Engineering at Sandip University (2023-2027), combining technical expertise with marketing prowess to deliver innovative digital solutions.
+                    </p>
+                    
+                    <div class="grid grid-cols-2 gap-6">
+                        <div class="text-center p-4 bg-white rounded-xl shadow-sm">
+                            <div class="text-3xl font-bold text-primary mb-2">7+</div>
+                            <div class="text-gray-600">Clients Acquired</div>
+                        </div>
+                        <div class="text-center p-4 bg-white rounded-xl shadow-sm">
+                            <div class="text-3xl font-bold text-secondary mb-2">5+</div>
+                            <div class="text-gray-600">Internships Completed</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-dark rounded-xl p-6 text-green-400 font-mono text-sm overflow-x-auto">
+                    <div class="mb-4">
+                        <span class="text-purple-400">class</span> <span class="text-yellow-400">DigitalMarketer</span>:
+                    </div>
+                    <div class="ml-4 space-y-2">
+                        <div><span class="text-blue-400">def</span> <span class="text-yellow-400">__init__</span>(self):</div>
+                        <div class="ml-4 space-y-1">
+                            <div>self.name = <span class="text-orange-400">"Gaurav Dhikale"</span></div>
+                            <div>self.role = <span class="text-orange-400">"Digital Marketing Specialist"</span></div>
+                            <div>self.skills = [</div>
+                            <div class="ml-4">
+                                <div><span class="text-orange-400">"SEO & SEM"</span>,</div>
+                                <div><span class="text-orange-400">"Content Marketing"</span>,</div>
+                                <div><span class="text-orange-400">"Meta Ads"</span>,</div>
+                                <div><span class="text-orange-400">"Google Analytics"</span></div>
+                            </div>
+                            <div>]</div>
+                            <div>self.education = <span class="text-orange-400">"B.Tech CSE (2023-2027)"</span></div>
+                            <div>self.location = <span class="text-orange-400">"Nashik, Maharashtra"</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: AboutSection -->
+
+    <!-- Skills Section -->
+    <!-- @COMPONENT: SkillsSection [Interactive skill bars with categories] -->
+    <section class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl lg:text-5xl font-bold text-dark mb-6">Skills & Technologies</h2>
+                <p class="text-xl text-gray-600">Tools and technologies I use to drive marketing success</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-16">
+                <div class="text-center p-6 bg-gradient-to-br from-purple-50 to-purple-100 rounded-xl hover:shadow-lg transition-all duration-300">
+                    <div class="bg-primary text-white p-4 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-chart-line text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold text-dark mb-2">Analytics</h3>
+                    <p class="text-gray-600 text-sm">Google Analytics, Data Analysis</p>
+                </div>
+                
+                <div class="text-center p-6 bg-gradient-to-br from-teal-50 to-teal-100 rounded-xl hover:shadow-lg transition-all duration-300">
+                    <div class="bg-secondary text-white p-4 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                        <i class="fab fa-facebook text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold text-dark mb-2">Meta Ads</h3>
+                    <p class="text-gray-600 text-sm">Facebook & Instagram Campaigns</p>
+                </div>
+                
+                <div class="text-center p-6 bg-gradient-to-br from-purple-50 to-purple-100 rounded-xl hover:shadow-lg transition-all duration-300">
+                    <div class="bg-primary text-white p-4 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-search text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold text-dark mb-2">SEO & SEM</h3>
+                    <p class="text-gray-600 text-sm">Search Engine Optimization</p>
+                </div>
+                
+                <div class="text-center p-6 bg-gradient-to-br from-teal-50 to-teal-100 rounded-xl hover:shadow-lg transition-all duration-300">
+                    <div class="bg-secondary text-white p-4 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-pen-fancy text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold text-dark mb-2">Content Creation</h3>
+                    <p class="text-gray-600 text-sm">Copywriting, Visual Content</p>
+                </div>
+            </div>
+            
+            <!-- Skill Progress Bars -->
+            <div class="grid md:grid-cols-2 gap-8">
+                <div>
+                    <h4 class="text-xl font-semibold text-dark mb-6">Marketing Tools</h4>
+                    <div class="space-y-4">
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-gray-700">Google Analytics</span>
+                                <span class="text-gray-700">90%</span>
+                            </div>
+                            <div class="bg-gray-200 rounded-full h-2">
+                                <div class="bg-primary h-2 rounded-full skill-bar" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-gray-700">Meta Ads Manager</span>
+                                <span class="text-gray-700">85%</span>
+                            </div>
+                            <div class="bg-gray-200 rounded-full h-2">
+                                <div class="bg-secondary h-2 rounded-full skill-bar" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-gray-700">HubSpot</span>
+                                <span class="text-gray-700">80%</span>
+                            </div>
+                            <div class="bg-gray-200 rounded-full h-2">
+                                <div class="bg-primary h-2 rounded-full skill-bar" style="width: 80%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="text-xl font-semibold text-dark mb-6">Creative & Technical</h4>
+                    <div class="space-y-4">
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-gray-700">Canva</span>
+                                <span class="text-gray-700">95%</span>
+                            </div>
+                            <div class="bg-gray-200 rounded-full h-2">
+                                <div class="bg-secondary h-2 rounded-full skill-bar" style="width: 95%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-gray-700">Copywriting</span>
+                                <span class="text-gray-700">88%</span>
+                            </div>
+                            <div class="bg-gray-200 rounded-full h-2">
+                                <div class="bg-primary h-2 rounded-full skill-bar" style="width: 88%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-gray-700">Data Analysis</span>
+                                <span class="text-gray-700">82%</span>
+                            </div>
+                            <div class="bg-gray-200 rounded-full h-2">
+                                <div class="bg-secondary h-2 rounded-full skill-bar" style="width: 82%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: SkillsSection -->
+
+    <!-- Experience Section -->
+    <!-- @COMPONENT: ExperienceSection [Timeline layout with internship details] -->
+    <section id="experience" class="py-20 bg-light">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl lg:text-5xl font-bold text-dark mb-6">Work Experience</h2>
+                <p class="text-xl text-gray-600">My professional journey and achievements</p>
+            </div>
+            
+            <div class="relative">
+                <!-- Timeline line -->
+                <div class="absolute left-8 top-0 bottom-0 w-px bg-gradient-to-b from-primary to-secondary hidden md:block"></div>
+                
+                <div class="space-y-12">
+                    <!-- Experience Item 1 -->
+                    <div class="relative flex flex-col md:flex-row md:items-center group">
+                        <div class="hidden md:block absolute left-6 w-4 h-4 bg-primary rounded-full border-4 border-white shadow-lg"></div>
+                        <div class="md:ml-16 bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-all duration-300 group-hover:scale-105">
+                            <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between mb-4">
+                                <div>
+                                    <h3 class="text-xl font-bold text-dark">Marketing Intern (Finance Sector)</h3>
+                                    <p class="text-primary font-semibold">Big Bulls (Remote)</p>
+                                </div>
+                                <span class="bg-primary/10 text-primary px-3 py-1 rounded-full text-sm font-medium mt-2 lg:mt-0 self-start">
+                                    July 2025 - Present
+                                </span>
+                            </div>
+                            <ul class="text-gray-600 space-y-2">
+                                <li class="flex items-start">
+                                    <i class="fas fa-check-circle text-secondary mt-1 mr-3"></i>
+                                    Acquiring clients and presenting financial market insights
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check-circle text-secondary mt-1 mr-3"></i>
+                                    Learned risk-reward analysis in stocks, commodities, and currency markets
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <!-- Experience Item 2 -->
+                    <div class="relative flex flex-col md:flex-row md:items-center group">
+                        <div class="hidden md:block absolute left-6 w-4 h-4 bg-secondary rounded-full border-4 border-white shadow-lg"></div>
+                        <div class="md:ml-16 bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-all duration-300 group-hover:scale-105">
+                            <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between mb-4">
+                                <div>
+                                    <h3 class="text-xl font-bold text-dark">Research & Content Writing Intern</h3>
+                                    <p class="text-secondary font-semibold">Cannibals Media LLP</p>
+                                </div>
+                                <span class="bg-secondary/10 text-secondary px-3 py-1 rounded-full text-sm font-medium mt-2 lg:mt-0 self-start">
+                                    June 2025
+                                </span>
+                            </div>
+                            <ul class="text-gray-600 space-y-2">
+                                <li class="flex items-start">
+                                    <i class="fas fa-check-circle text-primary mt-1 mr-3"></i>
+                                    Conducted analytical research and published content on Google Reviews
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check-circle text-primary mt-1 mr-3"></i>
+                                    Demonstrated responsibility and strong communication throughout the internship
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <!-- Experience Item 3 -->
+                    <div class="relative flex flex-col md:flex-row md:items-center group">
+                        <div class="hidden md:block absolute left-6 w-4 h-4 bg-primary rounded-full border-4 border-white shadow-lg"></div>
+                        <div class="md:ml-16 bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-all duration-300 group-hover:scale-105">
+                            <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between mb-4">
+                                <div>
+                                    <h3 class="text-xl font-bold text-dark">Copywriting Intern</h3>
+                                    <p class="text-primary font-semibold">InAmigos Foundation via Internshala</p>
+                                </div>
+                                <span class="bg-primary/10 text-primary px-3 py-1 rounded-full text-sm font-medium mt-2 lg:mt-0 self-start">
+                                    May 2025 - June 2025
+                                </span>
+                            </div>
+                            <ul class="text-gray-600 space-y-2">
+                                <li class="flex items-start">
+                                    <i class="fas fa-check-circle text-secondary mt-1 mr-3"></i>
+                                    Created compelling marketing content for various platforms
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check-circle text-secondary mt-1 mr-3"></i>
+                                    Practiced persuasive writing techniques to boost engagement
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <!-- Experience Item 4 -->
+                    <div class="relative flex flex-col md:flex-row md:items-center group">
+                        <div class="hidden md:block absolute left-6 w-4 h-4 bg-secondary rounded-full border-4 border-white shadow-lg"></div>
+                        <div class="md:ml-16 bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-all duration-300 group-hover:scale-105">
+                            <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between mb-4">
+                                <div>
+                                    <h3 class="text-xl font-bold text-dark">Freelance Telecalling & Sales Campaign</h3>
+                                    <p class="text-secondary font-semibold">Nashik</p>
+                                </div>
+                                <span class="bg-secondary/10 text-secondary px-3 py-1 rounded-full text-sm font-medium mt-2 lg:mt-0 self-start">
+                                    March 2023 - March 2025
+                                </span>
+                            </div>
+                            <ul class="text-gray-600 space-y-2">
+                                <li class="flex items-start">
+                                    <i class="fas fa-check-circle text-primary mt-1 mr-3"></i>
+                                    Acquired 7 clients in 6 days for digital marketing services
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check-circle text-primary mt-1 mr-3"></i>
+                                    Built lead lists, pitched services, and onboarded new clients
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: ExperienceSection -->
+
+    <!-- Projects Section -->
+    <!-- @COMPONENT: ProjectsSection [Grid layout with campaign showcases] -->
+    <section id="projects" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl lg:text-5xl font-bold text-dark mb-6">Projects & Campaigns</h2>
+                <p class="text-xl text-gray-600">Showcasing my marketing expertise and successful campaigns</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project 1 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300 group">
+                    <!-- Digital marketing workspace with laptop showing analytics dashboard -->
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&h=300" 
+                         alt="Digital marketing analytics dashboard" 
+                         class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300">
+                    <div class="p-6">
+                        <div class="flex items-center mb-3">
+                            <span class="bg-primary text-white px-2 py-1 rounded text-xs font-medium">Analytics</span>
+                            <span class="bg-secondary text-white px-2 py-1 rounded text-xs font-medium ml-2">Campaign</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-dark mb-3">Lead Generation Campaign</h3>
+                        <p class="text-gray-600 mb-4">
+                            Successful telecalling campaign that acquired 7 new clients for digital marketing services within 6 days.
+                        </p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-primary font-semibold">ROI: 250%</span>
+                            <i class="fas fa-arrow-right text-gray-400 group-hover:text-primary transition-colors duration-300"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 2 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300 group">
+                    <!-- Social media content creation workspace with design tools -->
+                    <img src="https://images.unsplash.com/photo-1611224923853-80b023f02d71?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&h=300" 
+                         alt="Social media content creation workspace" 
+                         class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300">
+                    <div class="p-6">
+                        <div class="flex items-center mb-3">
+                            <span class="bg-secondary text-white px-2 py-1 rounded text-xs font-medium">Content</span>
+                            <span class="bg-primary text-white px-2 py-1 rounded text-xs font-medium ml-2">Social Media</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-dark mb-3">Content Strategy Development</h3>
+                        <p class="text-gray-600 mb-4">
+                            Created comprehensive content strategies and managed social media platforms to improve engagement rates.
+                        </p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-secondary font-semibold">Engagement: +45%</span>
+                            <i class="fas fa-arrow-right text-gray-400 group-hover:text-secondary transition-colors duration-300"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 3 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300 group">
+                    <!-- Marketing analytics dashboard showing graphs and metrics -->
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&h=300" 
+                         alt="Marketing analytics dashboard with performance metrics" 
+                         class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300">
+                    <div class="p-6">
+                        <div class="flex items-center mb-3">
+                            <span class="bg-primary text-white px-2 py-1 rounded text-xs font-medium">SEO</span>
+                            <span class="bg-secondary text-white px-2 py-1 rounded text-xs font-medium ml-2">Research</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-dark mb-3">SEO Optimization Project</h3>
+                        <p class="text-gray-600 mb-4">
+                            Conducted analytical research and implemented SEO strategies to improve online visibility and search rankings.
+                        </p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-primary font-semibold">Traffic: +60%</span>
+                            <i class="fas fa-arrow-right text-gray-400 group-hover:text-primary transition-colors duration-300"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 4 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300 group">
+                    <!-- Digital marketing workspace showing Meta ads interface -->
+                    <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&h=300" 
+                         alt="Digital marketing workspace with laptop showing Meta ads interface" 
+                         class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300">
+                    <div class="p-6">
+                        <div class="flex items-center mb-3">
+                            <span class="bg-secondary text-white px-2 py-1 rounded text-xs font-medium">Meta Ads</span>
+                            <span class="bg-primary text-white px-2 py-1 rounded text-xs font-medium ml-2">Finance</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-dark mb-3">Financial Market Campaigns</h3>
+                        <p class="text-gray-600 mb-4">
+                            Developed and executed marketing campaigns for financial services, focusing on risk-reward analysis presentations.
+                        </p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-secondary font-semibold">Conversion: +35%</span>
+                            <i class="fas fa-arrow-right text-gray-400 group-hover:text-secondary transition-colors duration-300"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 5 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300 group">
+                    <!-- Content creation workspace with copywriting materials -->
+                    <img src="https://images.unsplash.com/photo-1542435503-956c469947f6?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&h=300" 
+                         alt="Content creation workspace with copywriting and design materials" 
+                         class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300">
+                    <div class="p-6">
+                        <div class="flex items-center mb-3">
+                            <span class="bg-primary text-white px-2 py-1 rounded text-xs font-medium">Copywriting</span>
+                            <span class="bg-secondary text-white px-2 py-1 rounded text-xs font-medium ml-2">Brand</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-dark mb-3">Brand Copywriting Portfolio</h3>
+                        <p class="text-gray-600 mb-4">
+                            Created compelling marketing content and practiced persuasive writing techniques to boost brand engagement.
+                        </p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-primary font-semibold">Engagement: +50%</span>
+                            <i class="fas fa-arrow-right text-gray-400 group-hover:text-primary transition-colors duration-300"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 6 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300 group">
+                    <!-- Social media content planning and creation setup -->
+                    <img src="https://images.unsplash.com/photo-1432888622747-4eb9a8efeb07?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&h=300" 
+                         alt="Social media content planning workspace with calendar and design tools" 
+                         class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300">
+                    <div class="p-6">
+                        <div class="flex items-center mb-3">
+                            <span class="bg-secondary text-white px-2 py-1 rounded text-xs font-medium">Design</span>
+                            <span class="bg-primary text-white px-2 py-1 rounded text-xs font-medium ml-2">Visual</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-dark mb-3">Visual Content Creation</h3>
+                        <p class="text-gray-600 mb-4">
+                            Collaborated with design teams to develop creative visual assets and ensure brand consistency across platforms.
+                        </p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-secondary font-semibold">Brand Consistency: 95%</span>
+                            <i class="fas fa-arrow-right text-gray-400 group-hover:text-secondary transition-colors duration-300"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: ProjectsSection -->
+
+    <!-- Contact Section -->
+    <!-- @COMPONENT: ContactSection [Contact form with social media integration] -->
+    <section id="contact" class="py-20 gradient-bg relative overflow-hidden">
+        <div class="absolute inset-0 bg-black/10"></div>
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl lg:text-5xl font-bold text-white mb-6">Get In Touch</h2>
+                <p class="text-xl text-white/90">Let's discuss your next marketing project</p>
+            </div>
+            
+            <div class="grid lg:grid-cols-2 gap-12 items-start">
+                <div class="text-white">
+                    <h3 class="text-2xl font-bold mb-8">Let's Connect</h3>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-center">
+                            <div class="bg-white/20 p-3 rounded-full mr-4">
+                                <i class="fas fa-envelope text-xl"></i>
+                            </div>
+                            <div>
+                                <p class="text-white/80">Email</p>
+                                <a href="mailto:gauravdhikale23@gmail.com" class="text-white font-semibold hover:text-secondary transition-colors duration-300">
+                                    gauravdhikale23@gmail.com
+                                </a>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center">
+                            <div class="bg-white/20 p-3 rounded-full mr-4">
+                                <i class="fas fa-phone text-xl"></i>
+                            </div>
+                            <div>
+                                <p class="text-white/80">Phone</p>
+                                <a href="tel:+919763701142" class="text-white font-semibold hover:text-secondary transition-colors duration-300">
+                                    +91 9763701142
+                                </a>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center">
+                            <div class="bg-white/20 p-3 rounded-full mr-4">
+                                <i class="fab fa-linkedin text-xl"></i>
+                            </div>
+                            <div>
+                                <p class="text-white/80">LinkedIn</p>
+                                <a href="https://www.linkedin.com/in/gaurav-dhikale" class="text-white font-semibold hover:text-secondary transition-colors duration-300">
+                                    View Profile
+                                </a>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center">
+                            <div class="bg-white/20 p-3 rounded-full mr-4">
+                                <i class="fas fa-map-marker-alt text-xl"></i>
+                            </div>
+                            <div>
+                                <p class="text-white/80">Location</p>
+                                <p class="text-white font-semibold">Nashik, Maharashtra</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-8">
+                        <a href="mailto:gauravdhikale23@gmail.com" 
+                           class="inline-flex items-center bg-white text-primary px-6 py-3 rounded-full font-semibold hover:bg-white/90 transition-all duration-300">
+                            <i class="fas fa-paper-plane mr-2"></i>
+                            Send Message
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Contact Form -->
+                <div class="bg-white/10 backdrop-blur-lg rounded-xl p-8 border border-white/20">
+                    <form class="space-y-6" data-implementation="Contact form should submit to backend API">
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-white/90 text-sm font-medium mb-2">First Name</label>
+                                <input type="text" 
+                                       class="w-full px-4 py-3 bg-white/20 border border-white/30 rounded-lg text-white placeholder-white/60 focus:border-secondary focus:outline-none focus:ring-2 focus:ring-secondary/20 transition-all duration-300"
+                                       placeholder="Your first name" 
+                                       data-mock="true">
+                            </div>
+                            <div>
+                                <label class="block text-white/90 text-sm font-medium mb-2">Last Name</label>
+                                <input type="text" 
+                                       class="w-full px-4 py-3 bg-white/20 border border-white/30 rounded-lg text-white placeholder-white/60 focus:border-secondary focus:outline-none focus:ring-2 focus:ring-secondary/20 transition-all duration-300"
+                                       placeholder="Your last name" 
+                                       data-mock="true">
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <label class="block text-white/90 text-sm font-medium mb-2">Email</label>
+                            <input type="email" 
+                                   class="w-full px-4 py-3 bg-white/20 border border-white/30 rounded-lg text-white placeholder-white/60 focus:border-secondary focus:outline-none focus:ring-2 focus:ring-secondary/20 transition-all duration-300"
+                                   placeholder="your@email.com" 
+                                   data-mock="true">
+                        </div>
+                        
+                        <div>
+                            <label class="block text-white/90 text-sm font-medium mb-2">Subject</label>
+                            <input type="text" 
+                                   class="w-full px-4 py-3 bg-white/20 border border-white/30 rounded-lg text-white placeholder-white/60 focus:border-secondary focus:outline-none focus:ring-2 focus:ring-secondary/20 transition-all duration-300"
+                                   placeholder="Project inquiry" 
+                                   data-mock="true">
+                        </div>
+                        
+                        <div>
+                            <label class="block text-white/90 text-sm font-medium mb-2">Message</label>
+                            <textarea rows="5" 
+                                      class="w-full px-4 py-3 bg-white/20 border border-white/30 rounded-lg text-white placeholder-white/60 focus:border-secondary focus:outline-none focus:ring-2 focus:ring-secondary/20 transition-all duration-300 resize-none"
+                                      placeholder="Tell me about your project..." 
+                                      data-mock="true"></textarea>
+                        </div>
+                        
+                        <button type="submit" 
+                                class="w-full bg-secondary hover:bg-secondary/90 text-white font-semibold py-3 px-6 rounded-lg transition-all duration-300 transform hover:scale-105"
+                                data-event="click:handleSubmit" 
+                                data-implementation="Should validate form before submission">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: ContactSection -->
+
+    <!-- Footer -->
+    <!-- @COMPONENT: Footer [Simple footer with social links] -->
+    <footer class="bg-dark text-white py-8">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-4 md:mb-0">
+                    <p class="text-gray-400">© 2025 Gaurav Dhikale. All rights reserved.</p>
+                </div>
+                <div class="flex space-x-6">
+                    <a href="https://www.linkedin.com/in/gaurav-dhikale" class="text-gray-400 hover:text-secondary transition-colors duration-300">
+                        <i class="fab fa-linkedin text-xl"></i>
+                    </a>
+                    <a href="mailto:gauravdhikale23@gmail.com" class="text-gray-400 hover:text-secondary transition-colors duration-300">
+                        <i class="fas fa-envelope text-xl"></i>
+                    </a>
+                    <a href="tel:+919763701142" class="text-gray-400 hover:text-secondary transition-colors duration-300">
+                        <i class="fas fa-phone text-xl"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- @END_COMPONENT: Footer -->
+
+    <script>
+        // Smooth scrolling for navigation links
+        (function() {
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                });
+            });
+
+            // Animate skill bars on scroll
+            const observerOptions = {
+                threshold: 0.5,
+                rootMargin: '0px 0px -100px 0px'
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const skillBars = entry.target.querySelectorAll('.skill-bar');
+                        skillBars.forEach(bar => {
+                            const width = bar.style.width;
+                            bar.style.width = '0%';
+                            setTimeout(() => {
+                                bar.style.width = width;
+                            }, 200);
+                        });
+                    }
+                });
+            }, observerOptions);
+
+            const skillsSection = document.querySelector('#skills') || document.querySelector('.skill-bar').closest('section');
+            if (skillsSection) {
+                observer.observe(skillsSection);
+            }
+
+            // Mobile menu toggle
+            const mobileMenuButton = document.querySelector('.md\\:hidden button');
+            if (mobileMenuButton) {
+                mobileMenuButton.addEventListener('click', function() {
+                    // TODO: Implement mobile menu toggle functionality
+                    console.log('Mobile menu toggle clicked');
+                });
+            }
+
+            // Contact form handling
+            const contactForm = document.querySelector('form');
+            if (contactForm) {
+                contactForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    // TODO: Implement form validation and submission
+                    console.log('Form submitted');
+                });
+            }
+        })();
+    </script>
+</body>
+</html>
