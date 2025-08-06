@@ -17,7 +17,7 @@ export default function HeroSection() {
           <div className="text-white animate-fade-in max-w-5xl">
             <p className="text-lg mb-4 text-white/90">Hello, I'm</p>
             <h1 className="text-5xl lg:text-7xl font-bold mb-6 leading-tight">
-              Gaurav<br />
+              <span className="text-white">Gaurav</span><br />
               <span className="text-secondary">Dhikale</span>
             </h1>
             <h2 className="text-2xl lg:text-3xl mb-6 text-white/90 font-light">
@@ -36,9 +36,9 @@ export default function HeroSection() {
               <Button
                 variant="outline"
                 onClick={() => scrollToSection("projects")}
-                className="border-2 border-white text-white px-8 py-3 rounded-full font-semibold hover:bg-white hover:text-primary transition-all duration-300 min-w-[160px]"
+                className="border-2 border-white text-white px-8 py-3 rounded-full font-semibold hover:bg-white hover:text-primary transition-all duration-300 min-w-[160px] bg-transparent"
               >
-                View My Work
+                <span className="text-white group-hover:text-primary">View My Work</span>
               </Button>
             </div>
           </div>
